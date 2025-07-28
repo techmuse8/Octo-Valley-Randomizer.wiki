@@ -11,5 +11,6 @@ Dumpling guide:
 1. Open the internet browser, then go to https://dumplingapp.com/
 1. Tap “Launch Dumpling”, then wait for Dumpling to load.
 1. Select “Dump only update files of a game.”
+<fill in the rest later>
 
 
