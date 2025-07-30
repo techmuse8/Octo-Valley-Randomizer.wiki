@@ -11,7 +11,6 @@ Dumpling guide:
 1. Open the internet browser, then go to https://dumplingapp.com/
 1. Tap “Launch Dumpling”, then wait for Dumpling to load.
 1. Select “Dump only update files of a game.”
-<fill in the rest later>
 1. Select Splatoon from the list of titles, then press +.
 1. Select the dump destination, turn on the initial scan for required empty space, select Confirm. then wait for the dump to finish.
 1. Once the dump has been completed, navigate back to the main menu, then exit Dumpling. You'll find the dump on your SD card/USB device in `<storage device root>/dumpling/Update/Splatoon`, which you can then copy to somewhere on your PC (TODO: Make sure this is correct, going off memory here)
