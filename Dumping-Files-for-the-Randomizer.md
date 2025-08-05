@@ -13,7 +13,7 @@ Dumpling guide:
 1. Select “Dump only update files of a game.”
 1. Select Splatoon from the list of titles, then press +.
 1. Select the dump destination, turn on the initial scan for required empty space, select Confirm. then wait for the dump to finish.
-1. Once the dump has been completed, navigate back to the main menu, then exit Dumpling. You'll find the dump on your SD card/USB device in `<storage device root>/dumpling/Update/Splatoon`, which you can then copy to somewhere on your PC (TODO: Make sure this is correct, going off memory here)
+1. Once the dump has been completed, navigate back to the main menu, then exit Dumpling. You'll find the dump on your SD card/USB device in `<storage device root>/Dumpling/Updatea/Splatoon`, which you can then copy to somewhere on your PC.
 
 If you already have the update loaded into Cemu, you can access the game files by right-clicking the game in Cemu, then selecting "Update directory." You can then copy the "content" folder that in the file browser window that pops up to wherever you wish.
 
