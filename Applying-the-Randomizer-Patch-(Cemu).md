@@ -14,6 +14,6 @@ This page will teach you how to apply the randomizer patch if you're using Cemu.
 <img src="https://github.com/techmuse8/Octo-Valley-Randomizer/blob/main/wiki_assets/img/applying_rando_cemu_step4.png?raw=true" width="80%">
 
 5. From here you can just launch the game in Cemu with the randomizer enabled. If all went right, you should be greeted to an edited title screen with a custom logo for the randomizer, and you're free to enjoy the mod from there! 
-<img src="https://github.com/techmuse8/Octo-Valley-Randomizer/blob/main/wiki_assets/img/applying_rando_wiiu_step4.png?raw=true" width="65%">
+<img src="https://github.com/techmuse8/Octo-Valley-Randomizer/blob/main/wiki_assets/img/applying_rando_wiiu_step4.png?raw=true" width="75%">
 
   * If starting from a fresh save file (recommended, but not required), you'll be greeted to some custom text for the first 2 tutorial messages beforehand.
