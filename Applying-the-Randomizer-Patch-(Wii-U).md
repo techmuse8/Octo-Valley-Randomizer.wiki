@@ -1,8 +1,8 @@
 Requirements:
 
 * A Wii U with Aroma custom firmware
-* **(For Wii U users only)** [SDCafiine](https://github.com/wiiu-env/sdcafiine_plugin) for Aroma
-* **(For Wii U users only)** [CodePatchPlugin](https://github.com/theawesomecoder61/CodePatchPlugin), which is required if you enabled the weapon randomizer
+[SDCafiine](https://github.com/wiiu-env/sdcafiine_plugin) for Aroma
+[CodePatchPlugin](https://github.com/theawesomecoder61/CodePatchPlugin), which is required if you enabled the weapon randomizer
 
 1. After installing the 2 plugins linked above, navigate to the `output` folder found in the root directory of the randomizer.
 
