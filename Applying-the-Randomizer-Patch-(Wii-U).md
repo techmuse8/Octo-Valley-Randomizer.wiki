@@ -1,12 +1,13 @@
-Requirements:
+# Intro
+This page will teach you how to apply the randomizer patch if you're using a Wii U. If you want to apply the randomizer patch for playing on Cemu, follow [this guide](https://github.com/techmuse8/Octo-Valley-Randomizer/wiki/Applying-the-Randomizer-Patch-(Cemu)) instead.
+## Requirements:
 
 * A Wii U with Aroma custom firmware
-[SDCafiine](https://github.com/wiiu-env/sdcafiine_plugin) for Aroma
-[CodePatchPlugin](https://github.com/theawesomecoder61/CodePatchPlugin), which is required if you enabled the weapon randomizer
+* [SDCafiine](https://github.com/wiiu-env/sdcafiine_plugin) for Aroma, required for applying the randomized files onto the game
+* [CodePatchPlugin](https://github.com/theawesomecoder61/CodePatchPlugin), which is required if you enabled the weapon randomizer
 
-1. After installing the 2 plugins linked above, navigate to the `output` folder found in the root directory of the randomizer.
 
-For Wii U users:
+## Applying the Randomizer
 
 1. Navigate to the `Wii U` folder, then go into the folder with your appropriate randomizer seed.
 <img src="https://github.com/techmuse8/Octo-Valley-Randomizer/blob/main/wiki_assets/img/applying_rando_wiiu_step1.png?raw=true" width="60%">
