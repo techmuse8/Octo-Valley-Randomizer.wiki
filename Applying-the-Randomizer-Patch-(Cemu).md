@@ -1,4 +1,4 @@
-This page will teach you how to apply the randomizer patch if you're using Cemu.
+This page will teach you how to apply the randomizer patch if you're using Cemu. If you want to apply the randomizer patch for playing on console, follow [this guide](https://github.com/techmuse8/Octo-Valley-Randomizer/wiki/Applying-the-Randomizer-Patch-(Wii-U)) instead.
 
 1. Navigate to the `output` folder found in the root directory of the randomizer, go into the `Cemu` directory, then go into the folder named after your appropriate randomizer seed.
 <img src="https://github.com/techmuse8/Octo-Valley-Randomizer/blob/main/wiki_assets/img/applying_rando_cemu_step1.png?raw=true" width="80%">
