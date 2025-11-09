@@ -39,4 +39,4 @@ This guide will teach you how to obtain the necessary files required to use the 
 
 ## Dumping Guide (Cemu)
 
-If you already have the update loaded into Cemu, you can access the game files by right-clicking the game in Cemu, then selecting "Update directory." You can then copy the "content" folder that in the file browser window that pops up to wherever you wish.
+If you already have the update loaded into Cemu, you can access the game files by right-clicking the game in Cemu, then selecting "Update directory." You can then copy the "code" and "content" folders that in the file browser window that pops up to wherever you wish.
