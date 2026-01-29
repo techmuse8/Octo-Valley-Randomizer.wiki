@@ -2,7 +2,7 @@
 This guide will teach you how to obtain the necessary files required to use the Octo Valley Randomizer.
 ## Requirements
 * A Wii U with a copy of Splatoon of any region updated to the latest version (2.12.1 as of the time of writing, the randomizer will NOT work with any other versions)
-* A Wii U running Aroma custom firmware (link to wiiu.hacks.guide for more info)
+* A Wii U running Aroma custom firmware (Visit https://wiiu.hacks.guide for more information on doing so.)
 * An SD Card or USB drive with enough free space to dump the update (Around 630MB should suffice)
 
 
