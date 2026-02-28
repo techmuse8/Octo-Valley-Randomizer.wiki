@@ -19,10 +19,10 @@ Inside this folder you'll find the following:
 5. In the directory mentioned in step 1, go into the folder named `Patched RPX` and copy over the `.rpx` in said folder to the `code` folder of the update directory.
     - A backup of the vanilla RPX can be found in the `original_rpx` folder found in the randomizer's root directory.
 6. In Cemu, right click Splatoon in the title list, then select `Edit graphic packs`.
-<img src="https://github.com/techmuse8/Octo-Valley-Randomizer/blob/main/wiki_assets/img/applying_rando_cemu_step3.png?raw=true" width="30%">
+<img src="https://github.com/techmuse8/Octo-Valley-Randomizer/blob/main/wiki_assets/img/applying_rando_cemu_step6.png?raw=true" width="30%">
 
 7. In the graphic packs menu that appears, enable the pack `Octo Valley Randomizer` under the category `Mods`. 
-<img src="https://github.com/techmuse8/Octo-Valley-Randomizer/blob/main/wiki_assets/img/applying_rando_cemu_step4.png?raw=true" width="80%">
+<img src="https://github.com/techmuse8/Octo-Valley-Randomizer/blob/main/wiki_assets/img/applying_rando_cemu_step7.png?raw=true" width="80%">
 
 8. From here you can just launch the game in Cemu with the randomizer enabled. If all went right, you should be greeted to some text on the top-left corner of the screen displaying your current seed!
 <img src="https://github.com/techmuse8/Octo-Valley-Randomizer/blob/main/wiki_assets/img/applying_rando_wiiu_step4.png?raw=true" width="75%">
