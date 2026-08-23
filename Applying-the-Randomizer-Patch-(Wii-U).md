@@ -4,7 +4,7 @@ This page will teach you how to apply the randomizer patch if you're using a Wii
 
 * A Wii U with Aroma custom firmware
 * [SDCafiine](https://github.com/wiiu-env/sdcafiine_plugin) for Aroma, required for applying the randomized files onto the game
-* [CafeLoader](https://github.com/techmuse8/CafeLoader/releases/latest) for Aroma, required for applying the custom code patches
+* [Telkin Launcher](https://github.com/Zenith-Team/Telkin/releases/latest) for Aroma, required for applying the custom code patches
 
 
 ## Applying the Randomizer
@@ -12,7 +12,7 @@ This page will teach you how to apply the randomizer patch if you're using a Wii
 1. Navigate to the `Wii U` folder, then go into the folder with your appropriate randomizer seed.
 <img src="https://github.com/techmuse8/Octo-Valley-Randomizer/blob/main/wiki_assets/img/applying_rando_wiiu_step1.png?raw=true" width="70%">
 
-2. Select both the `cafeloader` and `wiiu` folders, then copy them to the root of your SD card. Make sure that you merge folders if asked.
+2. Select both the `telkin` and `wiiu` folders, then copy them to the root of your SD card. Make sure that you merge folders if asked.
 <img src="https://github.com/techmuse8/Octo-Valley-Randomizer/blob/main/wiki_assets/img/applying_rando_wiiu_step2.png?raw=true" width="70%">
 
 3. With the SD card being inserted into your Wii U with the randomizer patch, launch the game. From there you'll see the SDCafiine modpack menu, and from there you can select the randomizer patch, named `Octo Valley Randomizer - Seed {randomizer seed}`.
@@ -23,4 +23,4 @@ This page will teach you how to apply the randomizer patch if you're using a Wii
 
   * If starting from a fresh save file, you'll be greeted to some custom text for the first 2 tutorial messages beforehand.
   
-In order to fully disable the mod, ensure that you have disabled the CafeLoader plugin from the WUPS menu, alongside not selecting the mod in the SDCafiine modpack list.
+In order to fully disable the mod, ensure that you have disabled the Telkin plugin from the WUPS menu, alongside not selecting the mod in the SDCafiine modpack list.
