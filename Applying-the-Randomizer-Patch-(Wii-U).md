@@ -18,7 +18,7 @@ This page will teach you how to apply the randomizer patch if you're using a Wii
 3. With the SD card being inserted into your Wii U with the randomizer patch, launch the game. From there you'll see the SDCafiine modpack menu, and from there you can select the randomizer patch, named `Octo Valley Randomizer - Seed {randomizer seed}`.
 <img src="https://github.com/techmuse8/Octo-Valley-Randomizer/blob/main/wiki_assets/img/applying_rando_wiiu_step3.png?raw=true" width="70%">
 
-4. If all went right, you should now be greeted to some text in the top-left corner of the screen saying that the patches have been applied. If you don't see this text, ensure that you have the CafeLoader plugin installed, then try relaunching the game.
+4. If all went right, you should now be greeted to some text in the top-left corner of the screen that displays your current seed! If you don't see this text, ensure that you have the Telkin plugin installed, then try relaunching the game.
 <img src="https://github.com/techmuse8/Octo-Valley-Randomizer/blob/main/wiki_assets/img/applying_rando_wiiu_step4.png?raw=true" width="70%">
 
   * If starting from a fresh save file, you'll be greeted to some custom text for the first 2 tutorial messages beforehand.
